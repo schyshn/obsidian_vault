@@ -1,0 +1,16 @@
+private/
+
+# Obsidian の端末ごとの画面状態
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# 削除済みファイルと Syncthing の履歴・管理情報
+.trash/
+.stfolder/
+.stversions/
+
+# Syncthing のローカル設定・鍵・DB
+syncthing/config/
+
+general/.claudian/
+general/.obsidian/

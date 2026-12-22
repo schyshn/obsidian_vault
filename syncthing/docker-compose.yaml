@@ -1,0 +1,15 @@
+services:
+  syncthing:
+    container_name: syncthing
+    image: syncthing/syncthing:latest
+    restart: unless-stopped
+    # ローカル探索(21027/udp)のためhost。22000 tcp/udp = 同期, GUIは127.0.0.1のみ
+    network_mode: host
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Asia/Tokyo
+      - STGUIADDRESS=127.0.0.1:8384
+    volumes:
+      - ./config:/var/syncthing/config
+      - ..:/vaults

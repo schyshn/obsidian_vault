@@ -5,6 +5,12 @@
 
 
 ## IKEAで買うもの検討
+- ボーアクセル　棚板 80cm　（交換）
+	- https://www.ikea.com/jp/ja/p/boaxel-shelf-white-80453554/
+- 棚板　60cm
+	- https://www.ikea.com/jp/ja/p/boaxel-shelf-white-90453544/
+- ブラケット　1個
+	- https://www.ikea.com/jp/ja/p/boaxel-bracket-white-40453513/
 - まな板
 	- https://www.ikea.com/jp/ja/p/bergtunga-chopping-board-set-of-2-bright-yellow-lilac-40613007/
 - マガジンファイル
@@ -15,5 +21,7 @@
 	- https://www.ikea.com/jp/ja/p/uppdatera-pegboard-drawer-organiser-anthracite-30486420/
 - トロファスト
 	- https://www.ikea.com/jp/ja/p/trofast-frame-light-white-stained-pine-room-divider-50615384/
-	- 板
+	- 棚板　2セット
 		- https://www.ikea.com/jp/ja/p/trofast-shelf-light-white-stained-pine-40308700/
+- クッション
+	- https://www.ikea.com/jp/ja/p/roedarv-cushion-multicolour-60326487/

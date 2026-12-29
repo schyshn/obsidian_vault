@@ -25,3 +25,6 @@
 		- https://www.ikea.com/jp/ja/p/trofast-shelf-light-white-stained-pine-40308700/
 - クッション
 	- https://www.ikea.com/jp/ja/p/roedarv-cushion-multicolour-60326487/
+- ガラス容器
+- ジップロック
+	- 2.5l 2個
